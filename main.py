@@ -2,7 +2,8 @@
 """Sell Ice to a Penguin in One Line — make.fun entry.
 
 Writes a one-line pitch selling ice to a penguin to
-/output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
+/output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt). One line,
+126 characters, inside the 199-character gate.
 """
 
 import os
